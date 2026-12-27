@@ -4,6 +4,14 @@ Buffs: {
 }
 
 Items: {
+	TerrariumHelmet: {
+		Focus: {
+			Throwing: {
+				Description: Increases your maximum technique points by {0} & grants +110 stealth
+			}
+		}
+	}
+
 	CapeoftheSurvivor: {
 		DisplayName: Cape of the Survivor
 		Tooltip:
