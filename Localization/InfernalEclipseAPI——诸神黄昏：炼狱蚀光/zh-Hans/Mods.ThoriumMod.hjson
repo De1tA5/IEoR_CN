@@ -4,6 +4,14 @@ Buffs: {
 }
 
 Items: {
+	TerrariumHelmet: {
+		Focus: {
+			Throwing: {
+				Description: 最大技巧值增加{0}，给予110最大潜伏值
+			}
+		}
+	}
+
 	CapeoftheSurvivor: {
 		DisplayName: 生存者披风
 		Tooltip:
